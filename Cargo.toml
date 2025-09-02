@@ -1,0 +1,13 @@
+[package]
+name = "k8s-like-rs"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "k8s-like-rs"
+path = "src/main.rs"
+
+[dependencies]
+uuid = { version = "1.15.1", features = ["v7"] }
+chrono = { version = "0.4.40", features = ["clock"] }
+byte-unit = { version = "5.1.6" }
